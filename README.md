@@ -1,3 +1,13 @@
+# Waypost UI has moved
+
+Development continues in [Farzin312/waypost](https://github.com/Farzin312/waypost/tree/main/packages/ui).
+Install [Waypost](https://github.com/Farzin312/waypost#install) and run `waypost prepare --apply`
+in a project that uses UI. Use `waypost ui` for individual commands.
+
+This archive preserves earlier tags and commit pins so existing builds can still resolve them.
+
+---
+
 # waypost-ui
 
 Deterministic, **LLM-free** UI quality gate for agent-built (and human-built) front ends.
